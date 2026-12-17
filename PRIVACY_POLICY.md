@@ -1,5 +1,5 @@
 Privacy Policy for PeekBar
-Effective Date: March 2024 (замени на текущий месяц/год, если нужно)
+Effective Date: December 2026
 This privacy policy applies to the PeekBar app (hereby referred to as "Application") for mobile devices that was created by Roman Dubovik (hereby referred to as "Service Provider") as a Freemium app. This service is intended for use "AS IS".
 1. Information Collection and Use The Application does not collect, transmit, store, or share any personal data, user information, or analytics with the Service Provider or any third parties. All application settings, preferences, and operational data are saved locally on your device.
 2. Permissions To function properly, the Application requires specific device permissions:
